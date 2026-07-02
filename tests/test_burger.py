@@ -134,3 +134,5 @@ class TestBurger:
             "Price: 500"
         )
         assert burger.get_receipt() == expected
+
+        
